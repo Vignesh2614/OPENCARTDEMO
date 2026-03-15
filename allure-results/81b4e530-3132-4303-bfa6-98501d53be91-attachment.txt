@@ -1,0 +1,1 @@
+Exception occurred while clicking 'LoginBtn': Error: page.waitForTimeout: Target page, context or browser has been closed
